@@ -1,4 +1,6 @@
-# langevin-dynamics
+# Langevin Dynamics
 This code aims to simulate the dynamics of a particle governed by the Langevin equation, in the presence of an external force, temperature gradients, and such. The numerical integration is done by varying methods, including Euler-Maruyama, Milstein. The obtained particle density at the end of the simulation run is then compared against the Probability density predicted by the Fokker-Planck equation, and checked whether the results agree.
-# physical parameters
-The code was simulated for n number of particles mimicking real physical conditions. An ensemble of n mesoscopic particles in water were taken. A smooth potential was taken, which had two potential wells separated by a plateau region. Additionally, a linear temperature ramp was set-up between the wells, along the plateau region.
+# Physical Parameters
+The code was simulated for n number of particles mimicking real physical conditions. An ensemble of n mesoscopic particles in water was taken. A smooth potential was taken, which had two potential wells separated by a plateau region. Additionally, a linear temperature ramp was set-up between the wells, along the plateau region. This was done to observe Thermophoresis, and the motion is expected to be from the warmer to the cooler well. The diffusion constant had the value of water, constant everywhere, irrespective of the temperature gradient.
+# Results
+A total of three cases were done, for two different potentials. The two potentials only differ in their stiffness, which was set up to ensure a realistic computational time while following an Euler integration scheme. A shorter time step for the numerical integration required a longer computational time for $10^{8}$ steps, therefore it required a shorter plateau with a less steep well, so as to enable the particles to diffuse into the neighboring well. All three results showed significant Thermophoresis of the particles.
